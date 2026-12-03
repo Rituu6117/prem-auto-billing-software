@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "system_config",
+    "createdAt": "2026-07-26T05:29:07.006Z",
+    "updatedAt": "2026-07-26T05:53:03.203Z",
+    "garageName": "Prem Auto Service Center",
+    "phone": "8767627110",
+    "address": "Prem Auto Service Center, Shop No. 3, Near Highway Crossing, Main Road, Pune, Maharashtra",
+    "whatsappTemplate": "Hello {customerName}, your bike {bikeNumber} has been serviced at *Prem Auto Service Center*. Total amount due is *Rs. {grandTotal}*. Access your invoice here: {invoiceUrl}. Thank you for choosing us!",
+    "taxRatePercent": 0,
+    "currency": "INR",
+    "upiId": "premauto@ybl",
+    "upiName": "Prem Auto Service Center",
+    "settingsPin": "1234"
+  }
+]

@@ -1,0 +1,952 @@
+[
+  {
+    "_id": "6ad3180805b332acc17132d1",
+    "No": {
+      "": 1
+    },
+    "partName": "Mirror",
+    "Price": "100\"",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 21,
+    "salePrice": 100,
+    "updatedAt": "2026-10-17T07:28:04.612Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132d2",
+    "No": {
+      "": 2
+    },
+    "partName": "Shock absorber",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 21,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:28:04.645Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132d3",
+    "No": {
+      "": 3
+    },
+    "partName": "Tire",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.354Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132d4",
+    "No": {
+      "": 4
+    },
+    "partName": "Mudguard",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.356Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132d5",
+    "No": {
+      "": 5
+    },
+    "partName": "Front mudguard",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.358Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132d6",
+    "No": {
+      "": 6
+    },
+    "partName": "Number plate",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 21,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:28:04.980Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132d7",
+    "No": {
+      "": 7
+    },
+    "partName": "Indicator",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 24,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:28:06.023Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132d8",
+    "No": {
+      "": 8
+    },
+    "partName": "Wiring work",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 21,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:28:06.151Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132d9",
+    "No": {
+      "": 9
+    },
+    "partName": "Outside work",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.367Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132da",
+    "No": {
+      "": 10
+    },
+    "partName": "Headlight",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.369Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132db",
+    "No": {
+      "": 11
+    },
+    "partName": "Headlight bulb",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.371Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132dc",
+    "No": {
+      "": 12
+    },
+    "partName": "Visor",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.372Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132dd",
+    "No": {
+      "": 13
+    },
+    "partName": "Horn",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.373Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132de",
+    "No": {
+      "": 14
+    },
+    "partName": "Block piston",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.375Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132df",
+    "No": {
+      "": 15
+    },
+    "partName": "Head",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.376Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e0",
+    "No": {
+      "": 16
+    },
+    "partName": "Plug",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.378Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e1",
+    "No": {
+      "": 17
+    },
+    "partName": "Plug cap",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.379Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e2",
+    "No": {
+      "": 18
+    },
+    "partName": "Toolbox",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.381Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e3",
+    "No": {
+      "": 19
+    },
+    "partName": "Petrol tank",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.382Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e4",
+    "No": {
+      "": 20
+    },
+    "partName": "Petrol tank gauge",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.384Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e5",
+    "No": {
+      "": 21
+    },
+    "partName": "Panel",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.385Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e6",
+    "No": {
+      "": 22
+    },
+    "partName": "Seat",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.387Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e7",
+    "No": {
+      "": 23
+    },
+    "partName": "Seat cover",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.388Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e8",
+    "No": {
+      "": 24
+    },
+    "partName": "Backside cowl",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.390Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132e9",
+    "No": {
+      "": 25
+    },
+    "partName": "Carrier",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.391Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132ea",
+    "No": {
+      "": 26
+    },
+    "partName": "Backside mudguard",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.395Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132eb",
+    "No": {
+      "": 27
+    },
+    "partName": "Mech wheel",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.396Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132ec",
+    "No": {
+      "": 28
+    },
+    "partName": "Brake rod",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.397Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132ed",
+    "No": {
+      "": 29
+    },
+    "partName": "Brake cable",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.399Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132ee",
+    "No": {
+      "": 30
+    },
+    "partName": "Accelerator cable",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.400Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132ef",
+    "No": {
+      "": 31
+    },
+    "partName": "Liner",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.402Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f0",
+    "No": {
+      "": 32
+    },
+    "partName": "Front liner",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.403Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f1",
+    "No": {
+      "": 33
+    },
+    "partName": "Back liner",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.405Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f2",
+    "No": {
+      "": 34
+    },
+    "partName": "Tube",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.406Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f3",
+    "No": {
+      "": 35
+    },
+    "partName": "Tire tube",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.407Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f4",
+    "No": {
+      "": 36
+    },
+    "partName": "Guard",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.410Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f5",
+    "No": {
+      "": 37
+    },
+    "partName": "Silencer",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.411Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f6",
+    "No": {
+      "": 38
+    },
+    "partName": "Silencer packing",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.412Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f7",
+    "No": {
+      "": 39
+    },
+    "partName": "Kick",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.413Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f8",
+    "No": {
+      "": 40
+    },
+    "partName": "Footrest",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.415Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132f9",
+    "No": {
+      "": 41
+    },
+    "partName": "Bearing",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.416Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132fa",
+    "No": {
+      "": 42
+    },
+    "partName": "Clutch cable",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.417Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132fb",
+    "No": {
+      "": 43
+    },
+    "partName": "Indicator bulb",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.418Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132fc",
+    "No": {
+      "": 44
+    },
+    "partName": "Chain cover",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.420Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132fd",
+    "No": {
+      "": 45
+    },
+    "partName": "Chain socket",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.421Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132fe",
+    "No": {
+      "": 46
+    },
+    "partName": "Chain spray",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.422Z"
+  },
+  {
+    "_id": "6ad3180805b332acc17132ff",
+    "No": {
+      "": 47
+    },
+    "partName": "Servicing",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.423Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713300",
+    "No": {
+      "": 48
+    },
+    "partName": "Labor",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.424Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713301",
+    "No": {
+      "": 49
+    },
+    "partName": "Side stand",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.426Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713302",
+    "No": {
+      "": 50
+    },
+    "partName": "Side stand spring",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.427Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713303",
+    "No": {
+      "": 51
+    },
+    "partName": "Double stand",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.428Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713304",
+    "No": {
+      "": 52
+    },
+    "partName": "Double stand spring",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.429Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713305",
+    "No": {
+      "": 53
+    },
+    "partName": "Clutch plate",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.430Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713306",
+    "No": {
+      "": 54
+    },
+    "partName": "Pressure plate",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.431Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713307",
+    "No": {
+      "": 55
+    },
+    "partName": "Oil seal",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.432Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713308",
+    "No": {
+      "": 56
+    },
+    "partName": "Kick oil seal",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.433Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713309",
+    "No": {
+      "": 57
+    },
+    "partName": "Carburetor bowl",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.434Z"
+  },
+  {
+    "_id": "6ad3180805b332acc171330a",
+    "No": {
+      "": 58
+    },
+    "partName": "Filter",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.435Z"
+  },
+  {
+    "_id": "6ad3180805b332acc171330b",
+    "No": {
+      "": 59
+    },
+    "partName": "Carburetor packing",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.436Z"
+  },
+  {
+    "_id": "6ad3180805b332acc171330c",
+    "No": {
+      "": 60
+    },
+    "partName": "Meter",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.437Z"
+  },
+  {
+    "_id": "6ad3180805b332acc171330d",
+    "No": {
+      "": 61
+    },
+    "partName": "Meter cable",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.439Z"
+  },
+  {
+    "_id": "6ad3180805b332acc171330e",
+    "No": {
+      "": 62
+    },
+    "partName": "Lock set",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.440Z"
+  },
+  {
+    "_id": "6ad3180805b332acc171330f",
+    "No": {
+      "": 63
+    },
+    "partName": "Throttle grip",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.441Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713310",
+    "No": {
+      "": 64
+    },
+    "partName": "Gearboxer spring",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.443Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713311",
+    "No": {
+      "": 65
+    },
+    "partName": "Gearboxer oil seal",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.444Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713312",
+    "No": {
+      "": 66
+    },
+    "partName": "Engine oil",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.445Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713313",
+    "No": {
+      "": 67
+    },
+    "partName": "Carburetor",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.446Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713314",
+    "No": {
+      "": 68
+    },
+    "partName": "Chasy",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.447Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713315",
+    "No": {
+      "": 69
+    },
+    "partName": "Disc oil",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.448Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713316",
+    "No": {
+      "": 70
+    },
+    "partName": "Top cover packing",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.449Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713317",
+    "No": {
+      "": 71
+    },
+    "partName": "Top cover O-ring",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.450Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713318",
+    "No": {
+      "": 72
+    },
+    "partName": "Chain cover cap",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.451Z"
+  },
+  {
+    "_id": "6ad3180805b332acc1713319",
+    "No": {
+      "": 73
+    },
+    "partName": "Chain cover bolt",
+    "category": "General Spares",
+    "costPrice": 0,
+    "minQuantity": 5,
+    "quantity": 20,
+    "salePrice": 0,
+    "updatedAt": "2026-10-17T07:13:02.453Z"
+  }
+]

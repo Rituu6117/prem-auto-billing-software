@@ -1,0 +1,11 @@
+[
+    {
+        "_id": "fiji46vjcyemuthq2y7",
+        "createdAt": "2026-10-04T07:19:29.647Z",
+        "updatedAt": "2026-10-04T07:19:29.647Z",
+        "name": "Ritesh",
+        "email": "umbrajeritesh@gmail.com",
+        "passwordHash": "$2b$10$RIXaYKSdBGHx.u.FYaY5t.VEGCVtkFddfcBJoUJmj/E65MXTTBXsy",
+        "role": "super_admin"
+    }
+]

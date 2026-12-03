@@ -1,0 +1,6 @@
+{
+  "name": "Prem Auto Service Center Management System",
+  "description": "A complete full-stack Bike Garage Management System for Prem Auto Service Center, supporting custom bookings, invoicing, inventory tracking, service records, and report analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
