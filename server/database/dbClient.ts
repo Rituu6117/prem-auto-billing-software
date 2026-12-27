@@ -111,14 +111,48 @@ function matchesQuery(doc: Record<string, any>, query: Record<string, any>): boo
   return true;
 }
 
+function parseServiceAccountJson(rawJson: string): Record<string, any> {
+  let trimmed = rawJson.trim();
+  // Strip accidental outer single/double quotes when copied into env dashboards
+  if (
+    (trimmed.startsWith("'") && trimmed.endsWith("'")) ||
+    (trimmed.startsWith('"') && trimmed.endsWith('"'))
+  ) {
+    trimmed = trimmed.slice(1, -1).trim();
+  }
+
+  let parsed: Record<string, any>;
+  try {
+    parsed = JSON.parse(trimmed);
+  } catch {
+    // Retry after escaping raw newlines inside JSON string literals (e.g., pasted private_key blocks)
+    try {
+      const sanitized = trimmed.replace(/"([^"\\]*(\\.[^"\\]*)*)"/g, (match) =>
+        match.replace(/\r?\n/g, "\\n")
+      );
+      parsed = JSON.parse(sanitized);
+    } catch {
+      throw new Error(
+        "FIREBASE_SERVICE_ACCOUNT_JSON is not valid JSON. Paste the raw JSON object without extra wrapping quotes."
+      );
+    }
+  }
+
+  if (typeof parsed.private_key === "string") {
+    parsed.private_key = parsed.private_key.replace(/\\n/g, "\n");
+  }
+
+  if (!parsed.client_email || !parsed.private_key) {
+    throw new Error("Firebase service account JSON is missing required client_email or private_key.");
+  }
+
+  return parsed;
+}
+
 function loadFirebaseServiceAccount(): Record<string, any> {
   const inlineJson = process.env.FIREBASE_SERVICE_ACCOUNT_JSON;
   if (inlineJson && inlineJson.trim()) {
-    const parsed = JSON.parse(inlineJson);
-    if (typeof parsed.private_key === "string") {
-      parsed.private_key = parsed.private_key.replace(/\\n/g, "\n");
-    }
-    return parsed;
+    return parseServiceAccountJson(inlineJson);
   }
 
   if (process.env.VERCEL || !fs.existsSync(SERVICE_ACCOUNT_PATH)) {
@@ -128,7 +162,7 @@ function loadFirebaseServiceAccount(): Record<string, any> {
   }
 
   const raw = fs.readFileSync(SERVICE_ACCOUNT_PATH, "utf-8");
-  return JSON.parse(raw);
+  return parseServiceAccountJson(raw);
 }
 
 export async function initFirestore(): Promise<Firestore> {

@@ -16,22 +16,28 @@ function getJwtSecret(): string {
 
 // Auto-seed a default administrator if database is empty
 async function seedDefaultAdmin() {
-  const users = await UserModel.listAll();
-  if (users.length === 0) {
-    const defaultPassword = "admin123";
-    const passwordHash = await bcrypt.hash(defaultPassword, 10);
-    await UserModel.create({
-      name: "Super Admin",
-      email: "admin@premauto.com",
-      passwordHash,
-      role: "super_admin",
-    });
-    console.log("Seeded default Super Admin account: admin@premauto.com / admin123");
+  try {
+    const users = await UserModel.listAll();
+    if (users.length === 0) {
+      const defaultPassword = "admin123";
+      const passwordHash = await bcrypt.hash(defaultPassword, 10);
+      await UserModel.create({
+        name: "Super Admin",
+        email: "admin@premauto.com",
+        passwordHash,
+        role: "super_admin",
+      });
+      console.log("Seeded default Super Admin account: admin@premauto.com / admin123");
+    }
+  } catch (err: any) {
+    console.error("Skipped default admin seed:", err?.message || err);
   }
 }
 
-// Run the seed check
-seedDefaultAdmin();
+// Run the seed check safely without causing unhandled rejections
+seedDefaultAdmin().catch((err) => {
+  console.error("Skipped default admin seed:", err?.message || err);
+});
 
 export const AuthController = {
   async register(req: Request, res: Response) {

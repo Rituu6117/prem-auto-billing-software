@@ -6,6 +6,8 @@ coverage/
 *.log
 .env*
 !.env.example
+.vercel
+api/_app.cjs
 
 .vercel
 .env*

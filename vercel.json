@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
-  "buildCommand": "npx vite build",
+  "buildCommand": "npx vite build && npx esbuild server/app.ts --bundle --platform=node --format=cjs --packages=external --outfile=api/_app.cjs",
   "outputDirectory": "dist",
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/index" },

@@ -33,6 +33,27 @@ export function createApiApp() {
   app.use(express.json({ limit: "50mb" }));
   app.use(express.urlencoded({ extended: true, limit: "50mb" }));
 
+  // Lightweight health check endpoint (safe on cold start even if Firestore is unconfigured)
+  app.get("/api/health", async (_req, res) => {
+    try {
+      await initFirestore();
+      return res.status(200).json({
+        status: "ok",
+        database: "firestore",
+        connected: true,
+        timestamp: new Date().toISOString(),
+      });
+    } catch (err: any) {
+      return res.status(503).json({
+        status: "error",
+        database: "firestore",
+        connected: false,
+        message: err?.message || "Firestore initialization failed.",
+        timestamp: new Date().toISOString(),
+      });
+    }
+  });
+
   // Ensure Firestore is initialized before handling API routes (important for serverless cold starts)
   app.use("/api", async (_req, _res, next) => {
     try {
