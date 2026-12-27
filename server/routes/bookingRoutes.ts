@@ -4,8 +4,10 @@ import { AuthMiddleware } from "../middleware/authMiddleware";
 
 const router = Router();
 
-// Public booking request creation (No Auth Required)
+// Public booking endpoints (No Auth Required)
 router.post("/public", BookingController.publicCreate);
+router.post("/", BookingController.publicCreate);
+router.get("/public/track", BookingController.publicTrack);
 
 // Administrative workflows (Auth Required)
 router.get("/", AuthMiddleware.verifyToken as any, BookingController.list);

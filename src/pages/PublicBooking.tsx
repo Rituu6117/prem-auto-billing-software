@@ -157,10 +157,7 @@ export default function PublicBooking({ onGoToLogin }: PublicBookingProps) {
 
     setCheckingStatus(true);
     try {
-      const allBookings = await api.bookings.list();
-      const match = allBookings.filter(
-        (b) => b.bikeNumber.replace(/[^A-Za-z0-9]/g, "").toUpperCase() === searchQuery.replace(/[^A-Za-z0-9]/g, "").toUpperCase()
-      );
+      const match = await api.bookings.trackPublic(searchQuery);
 
       if (match.length === 0) {
         setSearchError("No active servicing records found for this registration number.");

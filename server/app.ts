@@ -29,6 +29,14 @@ export function createApiApp() {
     next();
   });
 
+  // Prevent browser/CDN caching of live API responses (e.g. Booking Queue & Dashboard stats)
+  app.use("/api", (_req, res, next) => {
+    res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, proxy-revalidate");
+    res.setHeader("Pragma", "no-cache");
+    res.setHeader("Expires", "0");
+    next();
+  });
+
   // Body parsers
   app.use(express.json({ limit: "50mb" }));
   app.use(express.urlencoded({ extended: true, limit: "50mb" }));

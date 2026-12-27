@@ -24,20 +24,55 @@ export const BookingController = {
     }
   },
 
+  // Public booking status lookup by bike plate (No auth required, non-sensitive fields only)
+  async publicTrack(req: Request, res: Response) {
+    try {
+      const bikeNumber = String(req.query.bikeNumber || "").replace(/[^A-Za-z0-9]/g, "").toUpperCase();
+      if (!bikeNumber) {
+        return res.status(400).json({ message: "Bike registration number is required." });
+      }
+      const allBookings = await BookingModel.listAll();
+      const matches = allBookings
+        .filter((b) => (b.bikeNumber || "").replace(/[^A-Za-z0-9]/g, "").toUpperCase() === bikeNumber)
+        .map((b) => ({
+          _id: b._id,
+          bookingId: b.bookingId,
+          bikeModel: b.bikeModel,
+          bikeBrand: b.bikeBrand,
+          serviceType: b.serviceType,
+          preferredDate: b.preferredDate,
+          preferredTime: b.preferredTime,
+          status: b.status,
+          createdAt: b.createdAt,
+        }));
+      return res.json(matches);
+    } catch (err: any) {
+      return res.status(500).json({ message: "Failed to track booking status." });
+    }
+  },
+
   // Public booking endpoint (No auth required)
   async publicCreate(req: Request, res: Response) {
     try {
       const {
         customerName,
+        name,
         mobile,
         mobileNumber,
+        phone,
         bikeNumber,
+        vehicleNumber,
+        registrationNumber,
         bikeBrand,
         bikeModel,
         serviceType,
+        service,
         pickupRequired,
         preferredDate,
+        date,
         preferredTime,
+        time,
+        timeSlot,
         address,
         problemDescription,
         email,
@@ -47,13 +82,25 @@ export const BookingController = {
         id,
       } = req.body;
 
-      const finalMobile = (mobile || mobileNumber || "").toString().trim();
+      const finalCustomerName = (customerName || name || "").toString().trim();
+      const finalMobile = (mobile || mobileNumber || phone || "").toString().trim();
+      const finalBikeNumber = (bikeNumber || vehicleNumber || registrationNumber || "").toString().trim();
+      const finalServiceType = (serviceType || service || "General Servicing").toString().trim();
+      const finalPreferredDate = (preferredDate || date || "").toString().trim();
+      const finalPreferredTime = (preferredTime || time || timeSlot || "").toString().trim();
       const finalBookingId = bookingId || id;
       const finalBrand = (bikeBrand || "").toString().trim();
       const rawModel = (bikeModel || "").toString().trim();
       const finalModel = rawModel || finalBrand || "Standard Bike";
 
-      if (!customerName || !finalMobile || !bikeNumber || !serviceType || !preferredDate || !preferredTime) {
+      if (
+        !finalCustomerName ||
+        !finalMobile ||
+        !finalBikeNumber ||
+        !finalServiceType ||
+        !finalPreferredDate ||
+        !finalPreferredTime
+      ) {
         return res.status(400).json({
           message: "Missing required booking details (Customer Name, Mobile, Bike Number, Service, Date, Time).",
         });
@@ -72,12 +119,12 @@ export const BookingController = {
 
       // Check if duplicate active booking exists for the same bike number and mobile on the same date
       const allBookings = await BookingModel.listAll();
-      const cleanPlate = bikeNumber.toString().toUpperCase().trim();
+      const cleanPlate = finalBikeNumber.toUpperCase();
       const recentDup = allBookings.find(
         (b) =>
           b.bikeNumber === cleanPlate &&
           b.mobile === finalMobile &&
-          b.preferredDate === preferredDate &&
+          b.preferredDate === finalPreferredDate &&
           ["pending", "accepted", "in_progress"].includes((b.status || "").toLowerCase())
       );
       if (recentDup) {
@@ -89,16 +136,16 @@ export const BookingController = {
 
       const booking = await BookingModel.create({
         bookingId: finalBookingId,
-        customerName: customerName.toString().trim(),
+        customerName: finalCustomerName,
         mobile: finalMobile,
         email: email ? email.toString().trim() : undefined,
         bikeNumber: cleanPlate,
         bikeBrand: finalBrand || undefined,
         bikeModel: finalModel,
-        serviceType: serviceType.toString().trim(),
+        serviceType: finalServiceType,
         pickupRequired: Boolean(pickupRequired),
-        preferredDate: preferredDate.toString().trim(),
-        preferredTime: preferredTime.toString().trim(),
+        preferredDate: finalPreferredDate,
+        preferredTime: finalPreferredTime,
         address: address ? address.toString().trim() : "",
         problemDescription: problemDescription ? problemDescription.toString().trim() : "",
         bikePhotoUrl: bikePhotoUrl || undefined,

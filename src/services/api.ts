@@ -141,6 +141,8 @@ export const api = {
     list: async () => request<any[]>("/bookings", {}, true),
     get: async (id: string) => request<any>(`/bookings/${id}`, {}, true),
     submitPublic: async (data: any) => request<any>("/bookings/public", { method: "POST", body: JSON.stringify(data) }),
+    trackPublic: async (bikeNumber: string) =>
+      request<any[]>(`/bookings/public/track?bikeNumber=${encodeURIComponent(bikeNumber)}`, {}, false),
     updateStatus: async (id: string, status: string) => request<any>(`/bookings/${id}/status`, { method: "PUT", body: JSON.stringify({ status }) }),
     delete: async (id: string) => request<any>(`/bookings/${id}`, { method: "DELETE" }),
   },
