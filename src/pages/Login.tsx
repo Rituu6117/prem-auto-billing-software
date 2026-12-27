@@ -207,8 +207,8 @@ export default function Login({ onLoginSuccess, onGoToPublicBooking }: LoginProp
               className="text-xs text-amber-500 hover:text-amber-400 font-medium transition-colors cursor-pointer"
             >
               {isRegister 
-                ? "Already have an account? Sign in here &rarr;" 
-                : "Need an account? Register operator here &rarr;"}
+                ? "Already have an account? Sign in here →" 
+                : "Need an account? Register operator here →"}
             </button>
           </div>
 

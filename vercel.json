@@ -3,6 +3,11 @@
   "version": 2,
   "buildCommand": "npx vite build && npx esbuild server/app.ts --bundle --platform=node --format=cjs --packages=external --outfile=api/_app.cjs",
   "outputDirectory": "dist",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "api/_app.cjs"
+    }
+  },
   "rewrites": [
     {
       "source": "/api/(.*)",
